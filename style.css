@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    position: relative;
+}
+#nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    
+}
+.li1{
+    margin: 10px;
+}
+#logo{
+    margin-top: 20px;
+    text-align: center;
+    
+}
+.li2{
+
+ margin: 10px;
+ 
+}
+#heading{
+    font-size: 350px;
+    position: absolute;
+    top: 40px;
+    left: 70px;
+    font-family: ' Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+}
+#image{
+    width: 567px;
+    height: 400px;
+    
+    position: relative;
+    left: 549px;
+    top: 210px;
+}
+#div1{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ9Zy4ROCOf1c6STzGheuyIw8WDVp69rLBDw&s);
+    object-fit: cover;
+    width: 200px;
+    height: 300px;
+    background-position: center;
+    left: 337px;
+    position: absolute;
+    background-repeat: no-repeat;
+    bottom: 120px;
+    z-index: 2;
+}
+#div2{
+    background-image: url(https://allroundclub.com/blog/wp-content/uploads/2021/10/how-to-draw-pikachu-150x150.png);
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    background-position: center;
+      position: absolute;
+    left: 226px;
+    top: 150px;
+    z-index: 1;
+}
+#div3{
+    background-image: url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5f4bd7a6-f763-4518-9b81-bdfd40ce3fc9/d26yf2h-e858f532-4b44-4584-a255-fdedf789cb0b.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi81ZjRiZDdhNi1mNzYzLTQ1MTgtOWI4MS1iZGZkNDBjZTNmYzkvZDI2eWYyaC1lODU4ZjUzMi00YjQ0LTQ1ODQtYTI1NS1mZGVkZjc4OWNiMGIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.ostKqa9du7dypTL9c8JMy83xPkGXtauyY78S1hp3bOU);
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    background-position: center;
+    position: absolute;
+    left: 125px;
+    top: 85px;
+    z-index: 0;
+}
+#text{
+    width: 200px;
+    height: 200px;
+    position: relative;
+    bottom: 70px;
+}
+h2{
+    font-size: large;
+    margin-left: 40px;
+    
+}
+p{
+    margin-left: 40px;
+    width: 400px;
+}
+h3{
+    font-size: large;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+#footer{
+    width: 100%;
+    height: 50px;
+    
+    position: absolute;
+    bottom: -3px;
+}
+h4{
+    font-size: larger;
+    margin-left: 40px;
+}
+h5{
+    text-align: end;
+    font-size: larger;
+    margin-right: 40px;
+    padding-bottom: 20px;
+    position: relative;
+    bottom: 20px;
+    text-decoration: underline;
+}
